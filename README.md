@@ -92,9 +92,17 @@ to keep the dataset version-aligned with the accepted manuscript.
 
 ## Citation
 
-If you use this dataset, taxonomy, or any of the scripts above, please cite
-the accompanying paper. A BibTeX entry will be added here upon publication;
-in the interim, please cite the arXiv preprint (link to be added).
+If you use this dataset, taxonomy or scripts, please cite the preprint.
+
+```bibtex
+@misc{bellibatlu2026promptevalsurvey,
+  title     = {A Systematic Survey and Taxonomy of Prompt Engineering Evaluation Frameworks for Large Language Models},
+  author    = {Bellibatlu, Rohith Reddy and Jena, Pratyush and Morla, Triveni and Zhang, Wenbin},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.23004718}
+}
+```
 
 For questions or corrections, please open an issue or email the corresponding
 author.
