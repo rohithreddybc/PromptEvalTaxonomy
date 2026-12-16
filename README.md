@@ -4,7 +4,7 @@ Companion repository for the manuscript:
 
 > **A Systematic Survey and Taxonomy of Prompt Engineering Evaluation
 > Frameworks for Large Language Models.**
-> Bellibatlu, Jena, Morla, Zhang (2026). Submitted to ACM Computing Surveys.
+> Bellibatlu, Jena, Morla, Zhang (2026). Preprint: https://doi.org/10.5281/zenodo.23004718
 
 Released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE).
 
@@ -84,8 +84,7 @@ algorithms (average linkage strongest agreement; the others clustered around
 
 ## Versioning
 
-The current contents reflect the manuscript state at submission to ACM
-Computing Surveys. A citable tagged version will be released upon acceptance
+The current contents reflect the preprint. A citable tagged version will be released upon acceptance
 to keep the dataset version-aligned with the accepted manuscript.
 
 ---
